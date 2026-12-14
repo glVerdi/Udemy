@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Div e span</title>
+    <style>
+        #topo {
+            background: blue;
+        }
+        #Conteudo {
+            background: red;
+        }
+        #rodape {
+            background: green;
+        }
+        .produto {
+            background: gray;
+            margin: 10px;
+        }
+        .azul {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div id="topo">
+        <img src="imagens/Amazon-Logo.png" alt="Logo da imagem" width="200">
+        <ul>
+            <li>Home</li>
+            <li>Produtos</li>
+            <li>Contato</li>
+        </ul>
+    </div>
+
+    <div id="Conteudo"> <!-- A div serve para dividir o meu site em diferentes estruturas e ocupa todos o espaçamento da tela. Usado para criar containers genéricos-->
+        <div class="produto">
+            Produto 1
+        </div>
+        <div class="produto">
+            Produto 2
+        </div>
+        <div class="produto">
+            Produto 3
+        </div>
+    </div>
+
+    <div id="rodape">
+        Todos os <span class="azul">direitos</span>  reservados
+    </div>
+
+    <!-- <span id="assinatura"> Agrupa os elementos linha a linha, é inline, ficando um na frente do outro, usado para criar containers genéricos
+        Gabriel
+    </span>
+    <span>
+        Leoncio 
+    </span> -->
+</body>
+</html>
