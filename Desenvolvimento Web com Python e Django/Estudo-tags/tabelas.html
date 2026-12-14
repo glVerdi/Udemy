@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabelas</title>
+</head>
+<body>
+    <h2>Produtos</h2>
+    <table border="2" width="100%"> <!-- Tabela com o seu estilo e a sua largura-->
+        <tr> <!-- Linha da tabela -->
+            <!-- Dados da tabela em colunas, como header: negrito e centralizado-->
+            <th>Código</th> 
+            <th>Produto</th>
+            <th>Preço</th>
+        </tr>
+
+        <tr>
+            <td>001</td>
+            <td>Notebook</td>
+            <td>R$ 2.500,99</td>
+        </tr>
+
+        <tr>
+            <td>002</td>
+            <td>Tablet</td>
+            <td>R$ 999,99</td>
+        </tr>
+
+        <tr>
+            <td rowspan="2">Desconto</td> <!-- O atributo rowspan serve para ocupar o numero de linhas, ocupando duas linhas-->
+            <td colspan="2">Cupom1 - R$ 10</td> <!-- O atributo colspan serve para ocupar o numero de colunas, ocupando duas colunas-->
+        </tr>
+
+        <tr>
+            <td colspan="2">Cupom2 - R$ 12</td>
+        </tr>
+
+        <tr>
+            <td>Total:</td>
+            <td colspan="2">R$ 3.478,98</td>
+        </tr>
+        <!-- Posso colocar imagens e links dentro da tabela-->
+    </table>
+
+    <img src="imagens/ferrari458.jpg" alt="Ferrari 458" width="100%">
+</body>
+</html>
