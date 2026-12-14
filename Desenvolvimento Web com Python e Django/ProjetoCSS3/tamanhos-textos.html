@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamanhos de textos</title>
+    <style>
+        div {
+            font-size: 30px;
+        }
+        .texto {
+            /* px -> tamanho fixo
+            % -> tamanho relativo
+            em -> tamanho relativo ao container do pai */
+            /* font-size: 32px; */
+            font-size: 2em;
+        }
+        .texto2 {
+            font-size: 1em; /* Aplica a unidade do filho, se não tiver aplica a unidade do pai */
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p class="texto">Conteúdo 1</p>
+        <p class="texto2">Conteúdo 2</p>
+    </div>
+    
+</body>
+</html>
