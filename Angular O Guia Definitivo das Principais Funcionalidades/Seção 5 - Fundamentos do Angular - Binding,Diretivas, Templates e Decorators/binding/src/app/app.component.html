@@ -1,0 +1,15 @@
+<input id="meu-input" [value]="inputText" [type]="inputType" [disabled]="isDisabled"> <!-- Property binding, o valor é passado da direita para a esquerda, do que está em "" para o que está em [], o valor do que está em [], não é repassado para "" -->
+
+<br>
+
+<button (click)="enableInput()">Habilitar</button>
+<button (click)="disableInput()">Desabilitar</button>
+
+<br>
+
+<button (click)="setPasswordTypeInput()">Senha</button>
+<button (click)="setTextTypeInput()">Texto</button>
+
+<br>
+
+<button (click)="logInputText()">Log</button>
