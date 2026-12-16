@@ -29,3 +29,6 @@ Se algo está indefinido olocar o optional chaining (?) depois da propriedade qu
 
 O ::ng-deep ajuda a acessar classes css dos componentes filhos que utilizamos nos componentes pais. Apartir do componente pai quer alterar algum estilo de algum componente filho. Dpois do ::ng-deep colocar a classe que irá ser alterada ou o id + a classe ou a tag + classe {o que será alterada !important}. Usar dentro da folha dos componentes
 O :hot isola toda a atualização do ::ng-deep, utilizar quando quer fazer uma atualização apenas local apenas em um componente, que não quer que vaze para outros componentes
+
+No HTML as propriedades são acessadas via JS e irão estar ligadas aos atributos. Atributos e propriedades podem modificar a mesma característica e podem ter o mesmo nome. A class é um atributo, tudo que está dentro da tag será um atributo
+ 
