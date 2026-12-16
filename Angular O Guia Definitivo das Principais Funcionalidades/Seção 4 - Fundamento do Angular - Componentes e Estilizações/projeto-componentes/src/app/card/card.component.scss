@@ -20,7 +20,8 @@
     font-size: 40px;
   }
 }
-  :host ::ng-deep mat-slider .mdc-slider__track--active_fill {
-  border-color: yellowgreen !important;
+
+.global { // Estilo está global e pode afetar outros componentes, tem prioridade
+  background-color: greenyellow;
 }
 
