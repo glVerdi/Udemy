@@ -27,6 +27,5 @@ O binding do angular, ele ouve as propriedades que forem referenciadas
 
 Se algo está indefinido olocar o optional chaining (?) depois da propriedade que é undefined, mas no futuro ele será um obejto. Colocar dentro da interpolação, que está no HTML a propriedade que está undefined(plano.infos?.tipo), no navegador não mostra nada, pois o valor final é undefined
 
-O ::ng-deep ajuda a acessar classes css dos componentes filhos que utilizamos nos componentes pais. Apartir do componente pai quer alterar algum estilo de algum componente filho. Dpois do ::ng-deep colocar a classe que irá ser alterada ou o id + a classe ou a tag + classe {o que será alterada !important}
-
+O ::ng-deep ajuda a acessar classes css dos componentes filhos que utilizamos nos componentes pais. Apartir do componente pai quer alterar algum estilo de algum componente filho. Dpois do ::ng-deep colocar a classe que irá ser alterada ou o id + a classe ou a tag + classe {o que será alterada !important}. Usar dentro da folha dos componentes
 O :hot isola toda a atualização do ::ng-deep, utilizar quando quer fazer uma atualização apenas local apenas em um componente, que não quer que vaze para outros componentes

@@ -3,6 +3,7 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppComponent } from './app.component';
 import { CardsModule } from './cards/cards.module';
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 
 @NgModule({
   declarations: [ // Declara os componetes, os pipes
@@ -10,7 +11,8 @@ import { CardsModule } from './cards/cards.module';
   ],
   imports: [ // Importa os módulos
     BrowserModule,
-    CardsModule // Importando o CardsModule para utilizar os cards em AppComponent
+    CardsModule,
+    BrowserAnimationsModule // Importando o CardsModule para utilizar os cards em AppComponent
   ],
   providers: [],
   bootstrap: [AppComponent]
