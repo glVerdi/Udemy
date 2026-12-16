@@ -4,6 +4,7 @@ import { CardComponent } from '../card/card.component';
 import { CardRoxoComponent } from '../card-roxo/card-roxo.component';
 import { CardButtonComponent } from '../card-button/card-button.component';
 import { CardRoxoButtonComponent } from '../card-roxo-button/card-roxo-button.component';
+import { CardCancelButtonComponent } from '../card-cancel-button/card-cancel-button.component';
 
 
 @NgModule({
@@ -11,7 +12,8 @@ import { CardRoxoButtonComponent } from '../card-roxo-button/card-roxo-button.co
     CardComponent,
     CardRoxoComponent,
     CardButtonComponent,
-    CardRoxoButtonComponent
+    CardRoxoButtonComponent,
+    CardCancelButtonComponent
   ],
   imports: [
     CommonModule

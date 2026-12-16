@@ -7,7 +7,6 @@ import { CardsModule } from './cards/cards.module';
 @NgModule({
   declarations: [ // Declara os componetes, os pipes
     AppComponent,
-
   ],
   imports: [ // Importa os módulos
     BrowserModule,
