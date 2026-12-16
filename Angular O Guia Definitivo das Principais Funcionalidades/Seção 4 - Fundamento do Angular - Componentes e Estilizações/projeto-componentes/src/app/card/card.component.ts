@@ -4,7 +4,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
   selector: 'app-card', // Nome do componente quando referenciar ele no html
   templateUrl: './card.component.html', // Aponta para o html do componente quando referenciar o seletor dentro de algum outro componente
   styleUrls: ['./card.component.scss'], // Os estilos que serão aplicados aos elementos do html desse componente, fica isolado a apenas ao CardComponent
-  encapsulation: ViewEncapsulation.None // Remove a encapsulação desse componente, não utilizar
+  // encapsulation: ViewEncapsulation.None // Remove a encapsulação desse componente, não utilizar
 })
 export class CardComponent {
   // Podemos colocar lógicas, criar propriedades, métodos, entre outros
