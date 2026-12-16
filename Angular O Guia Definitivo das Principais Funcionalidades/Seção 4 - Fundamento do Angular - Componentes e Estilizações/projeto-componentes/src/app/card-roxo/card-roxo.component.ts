@@ -6,5 +6,11 @@ import { Component } from '@angular/core';
   styleUrls: ['./card-roxo.component.scss']
 })
 export class CardRoxoComponent {
+  plano = {
+    infos: {
+      tipo: 'Completo',
+      preco: 250,
+    }
+  }
 
 }

@@ -20,3 +20,9 @@ O primeiro módulo a ser executado é o app.module e faz o bootstrap do AppCompo
 
 Criar um componente: ng g c NOME_DOcOMPONENTE
 Criar um módulo: ng g m NOME_MÓDULO
+
+Fazer a conexão entre o componente, classe typescript e o template desse componente, que é o arquivo HTML. Chamar as propriedades da nossa classe dentro do HTML, se faz utilizando a interpolação
+
+O binding do angular, ele ouve as propriedades que forem referenciadas 
+
+Se algo está indefinido olocar o optional chaining (?) depois da propriedade que é undefined, mas no futuro ele será um obejto. Colocar dentro da interpolação, que está no HTML a propriedade que está undefined(plano.infos?.tipo), no navegador não mostra nada, pois o valor final é undefined

@@ -6,5 +6,17 @@ import { Component } from '@angular/core';
   styleUrls: ['./card.component.scss'] // Os estilos que serão aplicados aos elementos do html desse componente, fica isolado a apenas ao CardComponent
 })
 export class CardComponent {
+  // Podemos colocar lógicas, criar propriedades, métodos, entre outros
+/*   tipo = 'Simples'
+  preco = 100
 
+  getFullPrice() { // Método que irá retornar uma string
+    return 'R$' + this.preco  + ',00/Mês' // Acessa a propriedade da classe preco
+  } */
+ plano = { // Propriedade que será um objeto, que terá outras propriedades
+  infos: { // Propriedade que será um objeto, que terá outra propriedades
+    tipo: 'Simples',
+    preco: 100,
+  }
+ }
 }
