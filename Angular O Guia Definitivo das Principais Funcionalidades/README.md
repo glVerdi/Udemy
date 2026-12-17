@@ -1,9 +1,19 @@
+# Criar projeto
+ng new NOME_DO_PROJETO
+
+# Executar projeto
+ng serve
+
 # Componentes
 É um layout que vai ter e que pode utilizar em vários locais diferentes e dentro do seu código vai ter uma lógica específica.
 Quando criar um componente é porque quer alocar uma lógica, somente para aquele lugar, pois ela é específica para aquele lugar.
 Não ficar repetindo o mesmo código, criar um componente com aquele código e referenciar este componente.
 Primeiro fazer a análise de como vai ser a organização, a componentização desse layout.
 Todo componente será uma classa JS.
+O primeiro componente a ser executado é o app.component
+
+# Criar componente
+ng g c NOME_DOcOMPONENTE
 
 # Módulos
 Serve para organizar os componentes. Se tiver componentes com a mesma lógica ou lógica parecida ou na mesma tela, pode criar um módulo para isso e colocar todos os componentes.
@@ -11,17 +21,12 @@ Declarar os componentes nesse módulo da primeira tela. Organizar os componentes
 Passar os valores de forma dinâmica, se o que muda uma coisa ou outra, criando um único componente
 Quando declara um componente em mais de um módulo - isso dá erro
 Criar módulos com componentes específicos, relacionados
-
-Criar projeto: ng new NOME_DO_PROJETO
-Executar o projeto: ng serve
-
-O primeiro componente a ser executado é o app.component
 O primeiro módulo a ser executado é o app.module e faz o bootstrap do AppComponent
 
-Criar um componente: ng g c NOME_DOcOMPONENTE
+# Criar módulo
 Criar um módulo: ng g m NOME_MÓDULO
 
-Fazer a conexão entre o componente, classe typescript e o template desse componente, que é o arquivo HTML. Chamar as propriedades da nossa classe dentro do HTML, se faz utilizando a interpolação
+Fazer a conexão entre o componente, classe typescript e o template desse componente, que é o arquivo HTML. Chamar as propriedades da classe dentro do HTML, se faz utilizando a interpolação {{}}
 
 O binding do angular, ele ouve as propriedades que forem referenciadas 
 
