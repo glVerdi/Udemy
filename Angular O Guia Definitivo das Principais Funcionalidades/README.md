@@ -63,3 +63,6 @@ Passar dados para o componente pai, partindo do filho , repassando algum dado do
 # Get e Set com @Input
 O set é para setar um valor, para receber um valor e alocar o valor que foi recebido em alguma outra variável
 O get é para pegar o valor da propriedade
+
+# Two way data binding
+Combinação do input e do output, forma de sincronizar com a propriedade do componente, geralmente é utilizada nos elementos de input, irão sempre ter o mesmo valor. Enviar o valor da propriedade para o elemnto de input e depois quando alguma coisa for digitada nesse input, quero enviar este valor digitado para esta mesma propriedade
