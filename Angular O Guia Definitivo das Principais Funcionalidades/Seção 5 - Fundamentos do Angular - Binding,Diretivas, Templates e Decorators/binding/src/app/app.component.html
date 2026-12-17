@@ -19,3 +19,19 @@
 <button [attr.title]="buttonTiltle">Teste</button> <!-- Deixar o atributo dinâmico  -->
 <button [attr.disabled]="buttonDisable ? true : null">Disabled</button> <!-- Se o buttonDisable for true, retorna o valor true, senão retorna o nulo (O Angular remove o elemento de disabled do elemento de botão)-->
 <button (click)="onButtonClick()">Mudar propriedade</button>
+
+<br>
+
+<button style="width: 100px; background-color: aqua;">Botão 0</button> <!-- Sem utilizar o angular -->
+<button [style.width]="widthButton1" [style.backgroundColor]="'blue'">Botão 1</button> <!-- O background será o valor fixo, pois esta dentro de aspas simples -->
+<button [style.width.px]="widthButton2" [style.backgroundColor]="'pink'">Botão 2</button> <!-- Diz qual será a unidade de medida do width -->
+<button [style]="'width: 140px; backgroundColor: brown;'">Botão 3</button> <!-- Recebe uma expressão que retornará uma string, esta string poderia estar em uma propriedade do componente  -->
+<button [style]="{width: '150px', backgroundColor: 'orange'}">Botão 4</button> <!-- Passar um objeto para o style, poderia ser uma propriedade do componente -->
+<button [style]="stylesObj">Botão 5</button>
+<br>
+
+<button (click)="updateStyleObj()">Atualizar obj</button>
+<button (click)="updateStyleObjCorrect()">Atualizar obj correto</button>
+<button (click)="updateWidth()">Atualizar width</button>
+
+

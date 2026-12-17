@@ -42,4 +42,26 @@ export class AppComponent {
     this.buttonTiltle = 'Título alterado'
     this.buttonDisable = !this.buttonDisable// Mandarei o valor contrário do valor atual dele - toogle
   }
+
+  widthButton1 = '110px'
+  widthButton2 = 130 // Não precisa colocar a unidade de medida, pois já estou dizendo qual será ela no meu componente
+  stylesObj = {
+    width: '160px',
+    backgroundColor: 'grey'}
+
+    updateStyleObj() {
+      this.stylesObj.width = '170px'
+      this.stylesObj.backgroundColor = 'lightblue'
+    }
+
+    updateStyleObjCorrect() {
+      this.stylesObj = {
+        width: '170px',
+        backgroundColor: 'lightblue'
+      }
+    }
+
+    updateWidth() {
+      this.widthButton2 = 200
+    }
 }

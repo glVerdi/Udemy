@@ -45,4 +45,7 @@ Propriedades do HTML dinâmicas, baseado no valor de alguma propriedade do compo
 Pegar/receber os eventos que ocorerão nos elementos HTML ()
 
 # Attribute binding
-Atributos de um elemento HTML, antes do atributo colocar [attr.ATRIBUTO-QUE-ESTÁ-USANDO]
+Atributos de um elemento HTML, antes do atributo colocar [attr.ATRIBUTO-QUE-ESTÁ-USANDO]=""
+
+# CSS Style binding
+Estilizar de forma dinâmica [style.O-QUER-MODIFICAR]=""
