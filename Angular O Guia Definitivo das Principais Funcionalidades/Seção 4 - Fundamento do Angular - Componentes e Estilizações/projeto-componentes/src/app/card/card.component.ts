@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation } from '@angular/core';
+import { Component, ViewEncapsulation, Input } from '@angular/core';
 
 @Component({ //Trata a classe como um componente
   selector: 'app-card', // Nome do componente quando referenciar ele no html
@@ -14,10 +14,14 @@ export class CardComponent {
   getFullPrice() { // Método que irá retornar uma string
     return 'R$' + this.preco  + ',00/Mês' // Acessa a propriedade da classe preco
   } */
- plano = { // Propriedade que será um objeto, que terá outras propriedades
+/*  plano = { // Propriedade que será um objeto, que terá outras propriedades
   infos: { // Propriedade que será um objeto, que terá outra propriedades
     tipo: 'Simples',
     preco: 100,
   }
- }
+ } */
+
+  // Receber valores de fora
+  @Input() planType: string = ''
+  @Input({required: true}) planPrice: number = 0 // input obrigatória, por causa do required
 }

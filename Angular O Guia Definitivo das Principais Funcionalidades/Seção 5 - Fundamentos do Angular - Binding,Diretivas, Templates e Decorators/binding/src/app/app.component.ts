@@ -64,4 +64,7 @@ export class AppComponent {
     updateWidth() {
       this.widthButton2 = 200
     }
+
+    isRedButton = false
+    isGreen = true
 }

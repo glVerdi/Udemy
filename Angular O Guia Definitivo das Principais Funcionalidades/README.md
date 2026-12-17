@@ -49,3 +49,10 @@ Atributos de um elemento HTML, antes do atributo colocar [attr.ATRIBUTO-QUE-EST�
 
 # CSS Style binding
 Estilizar de forma dinâmica [style.O-QUER-MODIFICAR]=""
+
+# CSS class binding
+A ideia é bem parecida com o propriety binding do style
+
+# @Input 
+Passar dados para os componetes filhos, repassando algum dado do componente pai para o componente filho. Ter um único componente que vai ter os seus valores dinâmicos e esses valores serão passados apartir do componente pai.
+No arquivo .ts colocar do pai colocar o @Input e no html do filho, onde está sendo referenciado o pai, colocar o nome dos inputs depois do nome do componente que está sendo referenciado. Exemplo: <app-card [planType]="cardPlanType" [planPrice]="cardPlanPrice"></app-card>
