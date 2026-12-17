@@ -9,4 +9,8 @@ export class AppComponent {
   /* Repassar estes valores para o card component */
   cardPlanType = 'Simples'
   cardPlanPrice = 100
+
+  handlePlanType(text: string) {
+    this.cardPlanType = text
+  }
 }

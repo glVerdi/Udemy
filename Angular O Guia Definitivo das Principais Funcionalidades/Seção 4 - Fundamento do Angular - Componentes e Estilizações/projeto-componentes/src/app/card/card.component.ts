@@ -22,10 +22,21 @@ export class CardComponent {
  } */
 
   // Receber valores de fora
-  @Input() planType: string = ''
   @Input({required: true}) planPrice: number = 0 // input obrigatória, por causa do required
+
+  private _planType:string ='' // Propriedade que irá guardar o valor que será passado via input, o valor mais atual e ninguem de fora pode acessar
+
+  @Input() set planType(value: string) { // Propriedade que será externalizada, vai receber o valor via input. Toda vez que o valor do cardPlanType mudar e passa o valor mais atualizado
+    this._planType = value.toUpperCase()
+  }
+
+  get planType(): string { // Retorna o valor que será alocado em upperCase, vai ser alocado quando chamar o planType
+    return this._planType
+  }
 
   buttonClicked(valueEmmited: boolean) {
     console.log('BUTTONcLICKED', valueEmmited)
+    console.log('planType', this.planType) // Pegando o valor
+    // this.planType = 'teste' // Executando o set
   }
 }

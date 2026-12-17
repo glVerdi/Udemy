@@ -59,3 +59,7 @@ No arquivo .ts do pai colocar o @Input e no html do pai, onde está sendo refere
 
 # @Output
 Passar dados para o componente pai, partindo do filho , repassando algum dado do componente filho para o componente pai. Tem que fazer um emit de algum valor que quer pegar no componente pai e este valor vai estar alocado na variável $event. No arquivo .ts do filho colocar o @Output e no html do pai, onde está sendo referenciado, colocar o nome dos outputs depois do nome do componente que está sendo referenciado. Exemplo:   <app-card-button (buttonClickerEmmiter)="buttonClicked($event)"></app-card-button>
+
+# Get e Set com @Input
+O set é para setar um valor, para receber um valor e alocar o valor que foi recebido em alguma outra variável
+O get é para pegar o valor da propriedade
