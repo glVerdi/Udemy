@@ -34,5 +34,10 @@ O :hot isola toda a atualização do ::ng-deep, utilizar quando quer fazer uma a
 No HTML as propriedades são acessadas via JS e irão estar ligadas aos atributos. Atributos e propriedades podem modificar a mesma característica e podem ter o mesmo nome. A class é um atributo, tudo que está dentro da tag será um atributo
 
 # Property binding
-Propriedades do HTML dinâmicas, baseado no valor de alguma propriedade do componente, da classe do componente angular
- 
+Propriedades do HTML dinâmicas, baseado no valor de alguma propriedade do componente, da classe do componente angular []. É mais comum a sua utilização
+
+# Event binding
+Pegar/receber os eventos que ocorerão nos elementos HTML ()
+
+# Attribute binding
+Atributos de um elemento HTML, antes do atributo colocar [attr.ATRIBUTO-QUE-ESTÁ-USANDO]

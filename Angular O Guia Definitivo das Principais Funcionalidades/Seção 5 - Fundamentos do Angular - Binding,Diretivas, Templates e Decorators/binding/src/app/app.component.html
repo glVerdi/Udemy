@@ -1,4 +1,4 @@
-<input id="meu-input" [value]="inputText" [type]="inputType" [disabled]="isDisabled"> <!-- Property binding, o valor é passado da direita para a esquerda, do que está em "" para o que está em [], o valor do que está em [], não é repassado para "" -->
+<input id="meu-input" [value]="inputText" [type]="inputType" [disabled]="isDisabled" (keyup)="handleInputKey($event)"> <!-- Property binding, o valor é passado da direita para a esquerda, do que está em "" para o que está em [], o valor do que está em [], não é repassado para "". Está enviando um valor. Event biding é o que está entre (), o keyUp, pega o valor do retorno por causa do $event, recebe um evento-->
 
 <br>
 
@@ -7,9 +7,15 @@
 
 <br>
 
-<button (click)="setPasswordTypeInput()">Senha</button>
+<button (click)="setPasswordTypeInput()">Senha</button> <!-- Event binding é o que está entre (), recebendo o click do botão. Está recebendo um valor-->
 <button (click)="setTextTypeInput()">Texto</button>
 
 <br>
 
 <button (click)="logInputText()">Log</button>
+
+<br>
+
+<button [attr.title]="buttonTiltle">Teste</button> <!-- Deixar o atributo dinâmico  -->
+<button [attr.disabled]="buttonDisable ? true : null">Disabled</button> <!-- Se o buttonDisable for true, retorna o valor true, senão retorna o nulo (O Angular remove o elemento de disabled do elemento de botão)-->
+<button (click)="onButtonClick()">Mudar propriedade</button>

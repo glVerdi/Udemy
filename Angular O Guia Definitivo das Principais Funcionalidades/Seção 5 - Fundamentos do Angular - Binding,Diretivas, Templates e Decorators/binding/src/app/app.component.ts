@@ -29,4 +29,17 @@ export class AppComponent {
   logInputText() {
     console.log(this.inputText)
   }
+
+  handleInputKey(event: KeyboardEvent) {
+    const currentText = (event.target as HTMLInputElement).value
+    console.log(currentText)
+  }
+
+  buttonTiltle = 'Título do botão'
+  buttonDisable = true
+
+  onButtonClick() {
+    this.buttonTiltle = 'Título alterado'
+    this.buttonDisable = !this.buttonDisable// Mandarei o valor contrário do valor atual dele - toogle
+  }
 }
