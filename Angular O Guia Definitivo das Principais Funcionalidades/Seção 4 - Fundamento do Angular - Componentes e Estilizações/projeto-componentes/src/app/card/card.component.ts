@@ -24,4 +24,8 @@ export class CardComponent {
   // Receber valores de fora
   @Input() planType: string = ''
   @Input({required: true}) planPrice: number = 0 // input obrigatória, por causa do required
+
+  buttonClicked(valueEmmited: boolean) {
+    console.log('BUTTONcLICKED', valueEmmited)
+  }
 }

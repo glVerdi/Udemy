@@ -1,7 +1,7 @@
 <div class="card">
   <div class="card__plan card__item">Plano <b>{{planType}}</b></div>
   <div class="card__price card__item">R${{planPrice}},00/Mês</div>
-  <app-card-button></app-card-button> <!-- Referenciando o componente filho do CardComponent-->
+  <app-card-button (buttonClickerEmmiter)="buttonClicked($event)"></app-card-button> <!-- Referenciando o componente filho do CardComponent-->
   <!-- Podemos chamar propriedades, invocar métodos da classe card.component.s, através da interpolação {{preco}} (acessando a classe do componente, fazendo referencia a propriedade e também pode ser colocado expressões JS)-->
   <app-card-cancel-button></app-card-cancel-button>
 </div>

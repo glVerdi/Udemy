@@ -55,4 +55,7 @@ A ideia é bem parecida com o propriety binding do style
 
 # @Input 
 Passar dados para os componetes filhos, repassando algum dado do componente pai para o componente filho. Ter um único componente que vai ter os seus valores dinâmicos e esses valores serão passados apartir do componente pai.
-No arquivo .ts colocar do pai colocar o @Input e no html do filho, onde está sendo referenciado o pai, colocar o nome dos inputs depois do nome do componente que está sendo referenciado. Exemplo: <app-card [planType]="cardPlanType" [planPrice]="cardPlanPrice"></app-card>
+No arquivo .ts do pai colocar o @Input e no html do pai, onde está sendo referenciado, colocar o nome dos inputs depois do nome do componente que está sendo referenciado. Exemplo: <app-card [planType]="cardPlanType" [planPrice]="cardPlanPrice"></app-card>
+
+# @Output
+Passar dados para o componente pai, partindo do filho , repassando algum dado do componente filho para o componente pai. Tem que fazer um emit de algum valor que quer pegar no componente pai e este valor vai estar alocado na variável $event. No arquivo .ts do filho colocar o @Output e no html do pai, onde está sendo referenciado, colocar o nome dos outputs depois do nome do componente que está sendo referenciado. Exemplo:   <app-card-button (buttonClickerEmmiter)="buttonClicked($event)"></app-card-button>
