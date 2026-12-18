@@ -72,3 +72,6 @@ Combinação do input e do output, forma de sincronizar com a propriedade do com
 
 # Ngfor
 É uma diretiva estrutural, serve para repetir elementos html apartir de uma lista de array, iremos fazer um loop sobre a lista do array e para cada item iremos renderizar um elemento html que especificamos
+
+# Ngstyle
+Deixa as coisas mais dinâmicas e consegue especificar várias propriedades de uma vez só, tudo em um mesmo objeto
