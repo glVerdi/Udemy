@@ -1,0 +1,17 @@
+<!-- <div style="background-color: green;" *ngIf="minhaProp; else meuTemplate">Sou uma div</div>  Mostra essa se o ngIf for verdadeiro
+
+<ng-template #meuTemplate>  O que está dentro dela é renderizado
+  <div style="background-color: red;">Sou uma outra div</div>  Mostra essa se o ngIf for falso
+</ng-template> -->
+
+<ng-container *ngIf="minhaProp; then meuTemplate; else meuOutroTemplate"></ng-container> <!-- Irá ter a lógica do ngIf, quando for verdadeira executa o que está em meuTemplate, quando for falso executa o que está em meuOutroTemplate. Fazer com esse ng-container se não quiser fazer diretamente no elemento html -->
+
+<ng-template #meuTemplate> <!--  O que está dentro dela é renderizado -->
+  <div style="background-color: green;">Sou a div "then"</div>  Mostra essa se o ngIf for falso
+</ng-template>
+
+<ng-template #meuOutroTemplate>  <!-- O que está dentro dela é renderizado -->
+  <div style="background-color: red;">Sou a div "else"</div>  Mostra essa se o ngIf for falso
+</ng-template>
+
+<button (click)="toggleProp()">Toggle</button>

@@ -66,3 +66,6 @@ O get é para pegar o valor da propriedade
 
 # Two way data binding
 Combinação do input e do output, forma de sincronizar com a propriedade do componente, geralmente é utilizada nos elementos de input, irão sempre ter o mesmo valor. Enviar o valor da propriedade para o elemnto de input e depois quando alguma coisa for digitada nesse input, quero enviar este valor digitado para esta mesma propriedade
+
+# Ngif
+É uma diretiva estrutural, modifica os elementos do HTML do template, tem que ter uma diretiva estrutural por elemento HTML
