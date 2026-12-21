@@ -78,3 +78,6 @@ Deixa as coisas mais dinâmicas e consegue especificar várias propriedades de u
 
 # Ngclass
 Faz o gerenciamento das classess que iremos aplicar a um elemento HTML. Na parte da chave, consegue especificar mais de uma classe
+
+# Pipes 
+Classes que possuem uma função que irão transformar um valor no template. pode trazer um valor da classe para o template (html), utilizar o pipe e converter este valor em algumm outro valor, podemos criar pipes - utilizar a mesma lógica em vários elementos e com essa lógica criar o pipe para não repetir o código. @Pipe({}), pode usar várias vezes 
