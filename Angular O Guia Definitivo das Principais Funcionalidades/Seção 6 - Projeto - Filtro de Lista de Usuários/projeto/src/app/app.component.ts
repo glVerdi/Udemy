@@ -10,12 +10,14 @@ import { IUser } from 'src/interfaces/user/user.interface';
 })
 export class AppComponent implements OnInit{
   usersList: IUser[] = []
+  userListFiltered: IUser[] = []
   userSelected: IUser = {} as IUser
   showUserDetails: boolean = false
 
   ngOnInit() {
     setTimeout(() => {
       this.usersList = UsersList
+      this.userListFiltered = this.usersList
     }, 1)
   }
 
