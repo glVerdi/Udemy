@@ -1,3 +1,21 @@
-<input type="text" #meuInput [(ngModel)]="teste" >
+<!-- Passagem por parÂmetro
+<input type="text" #meuInput ngModel>
 
-Valor: {{teste}} <!-- Consegue acessar o valor que foi digitado no input -->
+Valor: {{meuInput.value}}  Consegue acessar o valor que foi digitado no input
+
+<button (click)="clicou(meuInput)">Atualizar</button> -->
+
+<!-- Escopo -->
+ <div class="primo">
+  <!-- Primo: {{inputPai.value}}  Tentando acessar o inputPai fora do escopo (contexto) dela e acha que é uma propriedade do componente-->
+ </div>
+
+ <div class="pai" *ngIf="true">
+  <input #inputPai ngModel>
+
+  <div class="filho" *ngIf="true">
+    <input #inputFilho>
+
+    Filho: {{inputPai.value}}
+  </div>
+ </div>

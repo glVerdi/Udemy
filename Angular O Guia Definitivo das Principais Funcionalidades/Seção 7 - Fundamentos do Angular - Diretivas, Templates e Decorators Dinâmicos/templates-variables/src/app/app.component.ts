@@ -6,5 +6,10 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  teste = 'Gabriel'
+/* Passagem por parâmetro
+  clicou(input: HTMLInputElement) {
+    console.log(input.value)
+
+    input.value = 'Atualizado'
+  } */
 }
