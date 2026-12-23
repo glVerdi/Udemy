@@ -1,5 +1,6 @@
 import { UsersList } from './data/users-list';
 import { Component, OnInit } from '@angular/core';
+import { isWithinInterval } from 'date-fns';
 import { IFilterOptions } from 'src/interfaces/filter-options.interface';
 import { IUser } from 'src/interfaces/user/user.interface';
 
@@ -37,8 +38,25 @@ export class AppComponent implements OnInit{
 
     filteredList = this.filterUsersListByName(filterOptions.name, usersList)
     filteredList = this.filterUsersListByStatus(filterOptions.status, filteredList)
+    filteredList = this.filterUsersListByDate(filterOptions.startDate, filterOptions.endDate, filteredList)
 
     return filteredList
+  }
+
+  filterUsersListByDate(startDate: Date | undefined, endDate: Date | undefined, usersList: IUser[]): IUser[] {
+    const DATE_NOT_SELECTED = startDate === undefined || endDate === undefined
+
+    if(DATE_NOT_SELECTED) {
+      return usersList
+    }
+
+    const checkDateInterval = (user: IUser) => isWithinInterval(new Date(user.dataCadastro), {
+      start: startDate,
+      end: endDate
+    })
+
+    const listFiltered = usersList.filter(checkDateInterval)
+    return listFiltered
   }
 
   filterUsersListByStatus(status: boolean | undefined, usersList: IUser[]): IUser[] {
