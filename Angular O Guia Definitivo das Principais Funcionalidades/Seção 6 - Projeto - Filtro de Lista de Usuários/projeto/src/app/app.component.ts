@@ -8,14 +8,14 @@ import { IUser } from 'src/interfaces/user/user.interface';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent implements OnInit{
-  UsersList: IUser[] = []
+  usersList: IUser[] = []
   userSelected: IUser = {} as IUser
   showUserDetails: boolean = false
 
   ngOnInit() {
     setTimeout(() => {
-      this.UsersList = UsersList
-    }, 3000)
+      this.usersList = UsersList
+    }, 1)
   }
 
   onUserSelected(user: IUser) {
