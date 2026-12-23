@@ -81,3 +81,9 @@ Faz o gerenciamento das classess que iremos aplicar a um elemento HTML. Na parte
 
 # Pipes 
 Classes que possuem uma função que irão transformar um valor no template. pode trazer um valor da classe para o template (html), utilizar o pipe e converter este valor em algumm outro valor, podemos criar pipes - utilizar a mesma lógica em vários elementos e com essa lógica criar o pipe para não repetir o código. @Pipe({}), pode usar várias vezes 
+
+# Templates variables 
+Variáveis que criamos no template, no html e servem para acessar as propriedades de um elemento do template, de um template do componente
+
+# Change Detection
+Vai atualizar o template, o html, com os valores das propriedades da classe 
