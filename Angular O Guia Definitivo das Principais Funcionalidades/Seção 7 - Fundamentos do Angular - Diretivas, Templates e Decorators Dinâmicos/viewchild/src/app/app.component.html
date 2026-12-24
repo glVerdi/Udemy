@@ -1,0 +1,14 @@
+Meu input: <input type="text" #meuInput>
+
+<button (click)="updateInputText()">Atualizar</button><br>
+
+<button (click)="focus()">Foco</button>
+
+<div #minhaDiv>
+  Conteúdo Inicial.
+</div>
+
+<button (click)="updateDivContent()">Mudar Conteúdo</button>
+
+<app-filho #filhoComp ></app-filho> <!-- Quero pegar a instancia desse componente, cria um template variable. Acesando as propriedades e os métodos de um componente filho a partir de um componente pai -->
+<button (click)="hello()">Oi</button>
