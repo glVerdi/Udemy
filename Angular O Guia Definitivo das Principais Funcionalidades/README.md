@@ -94,3 +94,19 @@ Ajuda a pegar a instância do elemento html do template do componente, poderemos
 # ViewChildren
 Vai servir para pegar uma lista de elementos do html para poder manipular dentro da classe. Pode usar o método forEach (faz um loop sobre todos os itens que o viewchildren pega), toArray (traz um array de todos os elemnetos pego pelo viewchildren e todos esses elementos fazem referencias aos elementos originais).
 Retorna um objeto que possui a lista dos elementos 
+
+# Porque utilizar diretivas
+As diretivas permitem encapsular e reutilizar comportamentos em diferentes elementos da aplicação, evitando a duplicação de código e facilitando a manutenção.
+
+Sua utilização proporciona:
+
+- **Reutilização de código:** um mesmo comportamento pode ser aplicado a diferentes elementos e componentes.
+- **Separação de responsabilidades:** mantém os componentes focados em suas funcionalidades principais.
+- **Manutenibilidade:** alterações em um comportamento compartilhado são realizadas em um único lugar.
+- **Padronização:** garante comportamentos consistentes em toda a aplicação.
+- **Organização:** reduz a complexidade dos componentes e melhora a legibilidade do código.
+
+Dessa forma, as diretivas contribuem para uma arquitetura mais modular, organizada e escalável.
+
+@HostBinding() serve para alterar propriedades ou atributos do elemento que utiliza-la. É uma diretiva de atributo. A recomendação é usar o property binding
+@HostListener() fica escutando eventos que acontecem no elemento html que utiliza a diretiva
