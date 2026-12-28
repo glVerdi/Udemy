@@ -83,7 +83,14 @@ Faz o gerenciamento das classess que iremos aplicar a um elemento HTML. Na parte
 Classes que possuem uma função que irão transformar um valor no template. pode trazer um valor da classe para o template (html), utilizar o pipe e converter este valor em algumm outro valor, podemos criar pipes - utilizar a mesma lógica em vários elementos e com essa lógica criar o pipe para não repetir o código. @Pipe({}), pode usar várias vezes 
 
 # Templates variables 
-Variáveis que criamos no template, no html e servem para acessar as propriedades de um elemento do template, de um template do componente
+Variáveis que criamos no template, no html e servem para acessar as propriedades de um elemento do template, de um template do componente. #nome
 
 # Change Detection
 Vai atualizar o template, o html, com os valores das propriedades da classe 
+
+# ViewChild
+Ajuda a pegar a instância do elemento html do template do componente, poderemos acessar a esta instancia a partir da classe do componente, podemos pegar um elemento do html para manipular dentro da classe
+
+# ViewChildren
+Vai servir para pegar uma lista de elementos do html para poder manipular dentro da classe. Pode usar o método forEach (faz um loop sobre todos os itens que o viewchildren pega), toArray (traz um array de todos os elemnetos pego pelo viewchildren e todos esses elementos fazem referencias aos elementos originais).
+Retorna um objeto que possui a lista dos elementos 

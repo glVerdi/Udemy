@@ -1,4 +1,4 @@
-import { Component, ElementRef, viewChild, ViewChild } from '@angular/core';
+import { AfterViewInit, Component, ElementRef, OnInit, viewChild, ViewChild } from '@angular/core';
 import { FilhoComponent } from './filho/filho.component';
 
 @Component({
@@ -6,7 +6,7 @@ import { FilhoComponent } from './filho/filho.component';
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.scss']
 })
-export class AppComponent {
+export class AppComponent implements OnInit, AfterViewInit {
   @ViewChild('meuInput') meuInputEl!: ElementRef<HTMLInputElement> /* A propriedade não estará undefined no momento que usar ela  */
   @ViewChild('minhaDiv') minhaDivEl!: ElementRef<HTMLDivElement>
 
@@ -27,5 +27,18 @@ export class AppComponent {
   hello() {
     this.filhoCompRef.dizerOi()
     this.filhoCompRef.message = 'Eu disse "Oi"!'
+  }
+
+  constructor() { /* Carrega por primeiro */
+    console.log('constructor')
+  }
+
+  ngOnInit()  { /* Carrega no processo de carregamento desse componente. Carrega por segundo */
+    console.log('ngOnInit', this.meuInputEl)
+  }
+
+  ngAfterViewInit() { /* Carrega por último */
+    console.log('ngAfterViewInit', this.meuInputEl)
+    this.meuInputEl.nativeElement.focus()
   }
 }

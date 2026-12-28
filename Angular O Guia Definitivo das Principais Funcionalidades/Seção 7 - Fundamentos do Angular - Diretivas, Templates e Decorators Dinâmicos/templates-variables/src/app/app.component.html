@@ -16,6 +16,6 @@ Valor: {{meuInput.value}}  Consegue acessar o valor que foi digitado no input
   <div class="filho" *ngIf="true">
     <input #inputFilho>
 
-    Filho: {{inputPai.value}}
+    Filho: {{inputPai.value}} <!-- Consigo fazer isso porque filho está dentro do escopo de pai -->
   </div>
  </div>
