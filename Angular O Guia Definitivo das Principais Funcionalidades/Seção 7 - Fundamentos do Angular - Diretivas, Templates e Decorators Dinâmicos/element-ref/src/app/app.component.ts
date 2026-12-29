@@ -1,4 +1,5 @@
 import { AfterViewInit, Component, ElementRef, OnInit, ViewChild } from '@angular/core';
+import { TesteService } from './services/teste.service';
 
 @Component({
   selector: 'app-root',
@@ -8,13 +9,13 @@ import { AfterViewInit, Component, ElementRef, OnInit, ViewChild } from '@angula
 export class AppComponent implements OnInit, AfterViewInit{
   @ViewChild('minhaDiv') divEl!: ElementRef<HTMLDivElement>
 
-  constructor(private readonly _ElRef: ElementRef) { /* A propriedade _ElRef irá ter a referencia direta de todo template componente html*/
+  constructor(private readonly _elRef: ElementRef, private readonly _testeService: TesteService) { /* A propriedade _ElRef irá ter a referencia direta de todo template componente html*/
 
   }
 
   ngOnInit(){
-/*     console.log(this._ElRef)
-    const divEl = this._ElRef.nativeElement.querySelector('#minha-outra-div') as HTMLDivElement
+/*     console.log(this._elRef)
+    const divEl = this._elRef.nativeElement.querySelector('#minha-outra-div') as HTMLDivElement
 
     divEl.textContent = 'Sou a outra div'
     divEl.style.backgroundColor = 'blue'
@@ -37,6 +38,7 @@ export class AppComponent implements OnInit, AfterViewInit{
 /*     const novaDiv = document.createElement('div')  Essa div tem contexto global e não específico desse AppComponent
     novaDiv.textContent = 'Sou a nova div'
     novaDiv.classList.add('bg-red')
-    this._ElRef.nativeElement.appendChild(novaDiv) */
+    this._elRef.nativeElement.appendChild(novaDiv) */
+    this._testeService.create(this._elRef)
   }
 }
