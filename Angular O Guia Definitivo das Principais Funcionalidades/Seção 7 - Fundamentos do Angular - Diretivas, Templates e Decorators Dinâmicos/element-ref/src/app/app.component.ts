@@ -32,4 +32,11 @@ export class AppComponent implements OnInit, AfterViewInit{
     this.divEl.nativeElement.textContent = 'Sou uma div!'
     this.divEl.nativeElement.classList.add('minha-classe')
   }
+
+  createElement() {
+    const novaDiv = document.createElement('div') /* Essa div tem contexto global e não específico desse AppComponent */
+    novaDiv.textContent = 'Sou a nova div'
+    novaDiv.classList.add('bg-red')
+    this._ElRef.nativeElement.appendChild(novaDiv)
+  }
 }
