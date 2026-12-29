@@ -110,3 +110,6 @@ Dessa forma, as diretivas contribuem para uma arquitetura mais modular, organiza
 
 @HostBinding() serve para alterar propriedades ou atributos do elemento que utiliza-la. É uma diretiva de atributo. A recomendação é usar o property binding
 @HostListener() fica escutando eventos que acontecem no elemento html que utiliza a diretiva
+
+# Elemente Ref
+Irá embrulhar um elemento html do template e com ele teremos acesso direto a esse elemento html, não utiliza o document
